@@ -1,0 +1,2 @@
+69ce9a52788af99677fa6d2e3d8ea4a3ca4e2ef0d93cc36457c755daa2a26326  dist/tailscale-ipn.exe
+8b5ab8b71190c8c1c18d38efd92c88196384bff4592e739ca20ffbd97fbf2575  dist/resources.pri
